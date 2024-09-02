@@ -1,0 +1,3 @@
+ASL Alphabets: The [ASL (American Sign Language) alphabet](https://signconverter.com/asl-sign-language-alphabet/) consists of 26 hand signs, each representing a letter from A to Z. These signs are made using one hand and are foundational for spelling names, words, and phrases in ASL. Learning the ASL alphabet is a great first step in becoming familiar with sign language and is useful for finger-spelling when specific signs are unknown.
+
+![ASL Sign Language Alphabet](https://signconverter.com/assets/asl-sign-language-alphabet.jpg)
